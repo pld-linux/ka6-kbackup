@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.3.0
 %define		qtver		6.7.0
 %define		kaname		kbackup
 Summary:	Kbackup
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	2e2644c409c67969951226270289a0f8
+# Source0-md5:	0626b589caa45a6226018b19e545d0de
 URL:		https://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Qt5Compat-devel >= %{qtver}
@@ -116,15 +116,16 @@ rm -rf $RPM_BUILD_ROOT
 %{_iconsdir}/hicolor/32x32/mimetypes/text-x-kbp.png
 %{_datadir}/metainfo/org.kde.kbackup.appdata.xml
 %{_datadir}/mime/packages/kbackup.xml
-%lang(ca) %{_mandir}/ca/man1/kbackup.1*
-%lang(it) %{_mandir}/it/man1/kbackup.1*
+%{_mandir}/ar/man1/kbackup.1*
+%{_mandir}/ca/man1/kbackup.1*
+%{_mandir}/it/man1/kbackup.1*
 %{_mandir}/man1/kbackup.1*
-%lang(nl) %{_mandir}/nl/man1/kbackup.1*
-%lang(sv) %{_mandir}/sv/man1/kbackup.1*
-%lang(tr) %{_mandir}/tr/man1/kbackup.1*
-%lang(uk) %{_mandir}/uk/man1/kbackup.1*
-%lang(de) %{_mandir}/de/man1/kbackup.1*
-%lang(es) %{_mandir}/es/man1/kbackup.1*
-%lang(sl) %{_mandir}/sl/man1/kbackup.1*
-%lang(pt_BR) %{_mandir}/pt_BR/man1/kbackup.1*
-%lang(ru) %{_mandir}/ru/man1/kbackup.1*
+%{_mandir}/nl/man1/kbackup.1*
+%{_mandir}/sv/man1/kbackup.1*
+%{_mandir}/tr/man1/kbackup.1*
+%{_mandir}/uk/man1/kbackup.1*
+%{_mandir}/de/man1/kbackup.1*
+%{_mandir}/es/man1/kbackup.1*
+%{_mandir}/sl/man1/kbackup.1*
+%{_mandir}/pt_BR/man1/kbackup.1*
+%{_mandir}/ru/man1/kbackup.1*
